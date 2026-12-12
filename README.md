@@ -52,5 +52,5 @@ Tested on stock firmware `LAVA_LXX506_SW_U_V07_HW_V1.0_20250717` (Android 14).
 - [**ayusc**](https://github.com/ayusc/orangefox_device_lava_LXX503)
 - [**Ray-Senpai07**](https://github.com/Ray-Senpai07/orangefox_device_lava_LXX505)
 - [**Claude**](https://claude.ai)
-- *Maintainer:** [nitejjaiswal](https://github.com/nitejjaiswal/LXX506-ORANGEFOX-RECOVERY)
+- **Maintainer:** [nitejjaiswal](https://github.com/nitejjaiswal/LXX506-ORANGEFOX-RECOVERY)
 
