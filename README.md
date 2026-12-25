@@ -43,9 +43,13 @@
 
 Tested on stock firmware `LAVA_LXX506_SW_U_V07_HW_V1.0_20250717` (Android 14).
 
-- Boots, ADB works
-- Decryption works (enter your lock-screen PIN when asked)
-- Other features (MTP, backup/restore, ...): update after testing
+- [X] Boots, ADB works 
+- [X] Decryption works(enter your lock-screen PIN when asked)
+- [X] MTP, Backup, Restore works
+- [X] Fastboot mode works
+- [X] Customisation Features,Addons is works 
+- [ ] Magisk Integration (Not Included)
+- [ ] Mounting partitions `presist`, `protect_f`,`protect_s`, `nvdata`, `nvcfg` (Currently Not Working)
 
 ## Credits
 - [**OrangeFox Recovery Project**](https://orangefox.tech)
