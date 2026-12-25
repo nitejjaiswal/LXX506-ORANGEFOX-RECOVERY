@@ -7,6 +7,8 @@
 >
 > This is not a recovery image but a **boot image**, and it must be flashed to the `/boot` partition (the device is virtual A/B and has no recovery partition).
 
+> [![Download](https://img.shields.io/github/v/release/nitejjaiswal/LXX506-ORANGEFOX-RECOVERY?label=download)](https://github.com/nitejjaiswal/LXX506-ORANGEFOX-RECOVERY/releases/latest)
+
 ## How to install
 
 > [!NOTE]
@@ -19,7 +21,14 @@
 5. When you are done, reboot to system from the recovery.
 
 > [!NOTE]
-> Booting the image directly (`fastboot boot`) is not supported on this device, so it has to be flashed. If anything goes wrong, flash your stock `boot.img` back and report an issue.
+> Booting the image directly (`fastboot boot`) is not supported on this device, so it has to be flashed.
+> 
+> ADB is off by default. Enable it from the recovery settings.
+> 
+> Decryption was built and tested on the stock Android 14 firmware listed below. Other firmware versions can behave differently.
+
+> [!CAUTION]
+> Use at your own risk. Flashing can brick your device. Keep a backup of your stock `boot.img` and your partitions.
 
 ## Device info
 
@@ -41,14 +50,15 @@
 
 ## Status
 
-Tested on stock firmware `LAVA_LXX506_SW_U_V07_HW_V1.0_20250717` (Android 14).
+- :white_check_mark: Tested on Stock Firmware `LAVA_LXX506_SW_U_V07_HW_V1.0_20250717` (Android 14).
+- :white_check_mark: Tested on Lunaris 3.12 GSI (arm64, A/B, GApps, build 2026-09-20) (Android 16).
 
 - [x] Boots, ADB works
 - [x] Decryption works (enter your lock-screen PIN when asked)
 - [x] MTP, Backup, Restore work
 - [x] Fastboot mode works
 - [x] Customisation features & addons work
-- [ ] Magisk integration (not included)
+- [ ] Magisk integration not included (You Can Patch this boot image using Magisk or APatch for ROOT)
 - [ ] Mounting partitions `persist`, `protect_f`, `protect_s`, `nvdata`, `nvcfg` (currently not working)
 
 
